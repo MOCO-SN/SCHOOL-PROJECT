@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Create Notification</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/../css/notificationupdater.css">
+  <script type="module" src="/js/notificationupdater.js"></script>
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>📢 Create Notification</h2>
+
+    <input class="input" type="text" id="title" placeholder="Notification Title">
+    <input class="input" type="text" id="pdflinks" placeholder="Pdf Links">
+    <textarea class="input" id="message" placeholder="Notification Message"></textarea>
+
+    <div class="radio-group">
+      <strong>Select Type:</strong><br><br>
+      <div class="options">
+        <label for="MainNotification"> <input type="radio" name="type" value="MainNotification">Main Notification
+        </label><br>
+        <label for="RegularNotification"> <input type="radio" name="type" value="RegularNotification">Regular
+          Notification</label><br>
+        <label for="Notices"> <input type="radio" name="type" value="Notices">Notices</label>
+      </div>
+    </div>
+
+    <button onclick="createNotification()">Send Notification</button>
+  </div>
+
+</body>
+
+</html>
